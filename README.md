@@ -488,7 +488,7 @@ With the **HMC284 RF switch** and **Raspberry Pi Pico** already built into the m
   For a $\pi/2$ pulse ($\theta = \pi/2$), the NV spin is placed into an equal **superposition state**:
   $$|\psi\rangle = \frac{1}{\sqrt{2}}\big(|0\rangle + |1\rangle\big)$$
 * **Current Observation (Damped Oscillations):** Initial pulsed-microwave tests already show hints of Rabi oscillations, but the signal quickly flattens out. Because the current **532 nm TRU COMPONENTS laser** runs in continuous-wave (CW) mode, the green light constantly re-polarizes the spins back into $|0\rangle$ while the microwave pulse is trying to rotate them.
-* **Planned Hardware Upgrade (TTL-Modulated Laser):** Since the current laser module cannot be switched fast enough via TTL, the logical next upgrade outside the scope of this initial paper is replacing it with a **TTL-modulated 530 nm laser**. Pulsing both the laser and the microwaves will allow clean state initialization, undisturbed $R_y(\theta)$ spin rotation in the dark, and synchronized fluorescence readout.
+* **Planned Hardware Upgrade (TTL-Modulated Laser):** Since the current laser module cannot be switched fast enough via TTL, the logical next upgrade outside the scope of this initial paper is replacing it with a **TTL-modulated 520 nm laser**. Pulsing both the laser and the microwaves will allow clean state initialization, undisturbed $R_y(\theta)$ spin rotation in the dark, and synchronized fluorescence readout.
 
 
 ### 3. Preliminary Pulsed-Microwave Test (Damped Rabi Oscillation Attempt)

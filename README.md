@@ -432,6 +432,31 @@ The following three scripts located in `scripts/sweep_v2` orchestrate the synchr
   </tr>
 </table>
 
+## Optimized Dichroic Setup: Achieving ~3.5% ODMR Contrast
+
+<div align="center">
+  <img src="images/odmr_roi2002_1340_exp5ms_avg30_mask95_pwr0_20261128_185856_sensor.png" width="600"><br>
+  <em>NV diamond under the 4x microscope objective with the 64 × 64 ROI set to the brightest fluorescence spot above the CPWG loop.</em>
+</div>
+
+<table style="width:100%; border: none;">
+  <tr style="border: none;">
+    <td style="width:55%; text-align:center; vertical-align:middle; border: none;">
+      <img src="results/odmr_roi2002_1340_exp5ms_avg25_mask95_pwr0_20261128_182340.png" width="650"><br>
+      <em>CW-ODMR spectrum showing raw PL drift compensation (top) and double Lorentzian fit (bottom).</em>
+    </td>
+    <td style="width:45%; text-align:left; vertical-align:middle; border: none;">
+      <ul>
+        <li><strong>Optical Upgrade:</strong> Reinstalling the dichroic mirror in its proper orientation restored full 532 nm excitation efficiency while transmitting red NV fluorescence without the ~75% two-pass loss of a 50:50 beam splitter.</li>
+        <li><strong>CW-ODMR Protocol:</strong> Differential Snap-Sync sweep using <strong>25×</strong> pairwise averaging per frequency step.</li>
+        <li><strong>Microwave Drive:</strong> ADF4351 output set to <strong>Level 0 (-4.0 dBm)</strong>, modulated via the HMC284 switch into the CPWG micro-loop.</li>
+        <li><strong>Camera &amp; ROI:</strong> <strong>64 × 64 px<strong>, 5.0 ms</strong> exposure, with a <strong>&gt;95%</strong> intensity mask isolating the peak fluorescence core.</li>
+        <li><strong>Resonance Contrast:</strong> <strong>~3.5%</strong> ODMR contrast — a ~17.5× improvement over the initial ~0.2% baseline.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+          
 ## Outlook: 3D Magnetic Field Alignment, Rabi Oscillations & Next Hardware Steps
 
 Building on the current CW-ODMR setup, the existing hardware already opens the door to magnetic field vector sensing and first experiments toward coherent spin control:

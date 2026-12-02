@@ -3,14 +3,14 @@
 > ⚠️ **Project Status: Work in Progress (WIP)**  
 > This repository is actively being updated. Hardware and basic structures are documented, while detailed software scripts and final measurement plots are being added progressively. Feel free to watch the repository for updates!
 
-An independent, open-source **home-lab physics setup** inspired by the paper *"Modular low-cost 3D printed setup for experiments with NV centers in diamond"* (FH Münster). 
+An independent, open-source setup inspired by the paper *"Modular low-cost 3D printed setup for experiments with NV centers in diamond"* (FH Münster). 
 
 This project implements Optically Detected Magnetic Resonance (ODMR) to observe and manipulate quantum spin states at room temperature, utilizing a **ZWO ASI 585MC CMOS camera** for advanced imaging and flexible Region-of-Interest (ROI) data acquisition.
 
 ## Key Takeaways
 
-* **Correctly Oriented Dichroic Mirror Breakthrough (~3.5% Contrast):** Installing the dichroic mirror in its proper orientation unlocked full 532 nm excitation efficiency while cleanly passing the red NV fluorescence to the sensor. Combined with the **0.2 mm CPWG micro-loop**, the **ZWO ASI 585MC CMOS camera**, differential **HMC284** switching, and a **>90% ROI intensity mask**, this DIY setup achieves a room-temperature ODMR contrast of **~3.5%**
-* **50:50 Beam Splitter & Differential Masking (~1.0–1.55% Contrast):** As an intermediate step, replacing the misoriented dichroic with a 50:50 beam splitter increased excitation intensity on the diamond and boosted contrast up to ~1.55% (limited primarily by the inherent ~75% two-pass loss of a non-polarizing splitter).
+* **Dichroic Mirror (~3.5% Contrast):** The dichroic mirror unlocked the full 532 nm excitation efficiency. Combined with the **0.2 mm CPWG micro-loop**, the **ZWO ASI 585MC CMOS camera**, differential **HMC284** switching, and a **>90% ROI intensity mask**, this DIY setup achieves a room-temperature ODMR contrast of **~3.5%**
+* **50:50 Beam Splitter & Differential Masking (~1.0–1.55% Contrast):** As an intermediate step, using a 50:50 beam splitter increased excitation intensity on the diamond and boosted contrast up to ~1.55% (limited primarily by the inherent ~75% two-pass loss of a non-polarizing splitter).
 * **Initial Setup Limitation (~0.2% Contrast):** Early baseline measurements reached only ~0.2% contrast due to an inverted dichroic mirror configuration and an unmasked micro-stripline readout.
 * **RF Amplifier Input Protection:** Always place a sufficiently large attenuator (e.g., 3 dB) in front of the RF power amplifier to prevent permanent damage, as this broadband amplifier module is rated for a maximum input power of **+2 dBm**.
 

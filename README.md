@@ -7,6 +7,12 @@ An independent, open-source setup inspired by the paper *"Modular low-cost 3D pr
 
 This project implements Optically Detected Magnetic Resonance (ODMR) to observe and manipulate quantum spin states at room temperature, utilizing a **ZWO ASI 585MC CMOS camera** for advanced imaging and flexible Region-of-Interest (ROI) data acquisition.
 
+## Project Overview & Demo
+
+[![Building a 1-Qubit Quantum Setup at Home](https://youtube.com)](https://www.youtube.com/watch?v=yqR9ANJ6hEo)
+
+*Watch the 4-minute walkthrough showing the optical path, custom 2.87 GHz microwave PCBs, 3.5% ODMR contrast at room temperature, magnetic field splitting, and early Rabi oscillations.*
+
 ## Key Takeaways
 
 * **Dichroic Mirror (~3.5% Contrast):** The dichroic mirror unlocked the full 532 nm excitation efficiency. Combined with the **0.2 mm CPWG micro-loop**, the **ZWO ASI 585MC CMOS camera**, differential **HMC284** switching, and a **>90% ROI intensity mask**, this DIY setup achieves a room-temperature ODMR contrast of **~3.5%**

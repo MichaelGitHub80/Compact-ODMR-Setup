@@ -9,7 +9,7 @@ This project implements Optically Detected Magnetic Resonance (ODMR) to observe 
 
 ## Project Overview & Demo
 
-[![Building a 1-Qubit Quantum Setup at Home](images/youtube_thumbnail)](https://youtube.com)
+[![Building a 1-Qubit Quantum Setup at Home](images/youtube_thumbnail.jpg)](https://youtube.com)
 
 **Watch on YouTube:** [Building a 1-Qubit Quantum Setup at Home (4-Minute Walkthrough)](https://youtube.com)  
 *Overview of the optical path, custom 2.87 GHz microwave PCBs, 3.5% ODMR contrast at room temperature, magnetic field splitting, and early Rabi oscillations.*
